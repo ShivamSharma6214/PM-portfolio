@@ -62,7 +62,6 @@ export function Contact() {
                 <Button
                   href={profile.resumeHref}
                   variant="quiet"
-                  external
                   aria-label={a11y.resumeLink}
                 >
                   {buttons.heroSecondary}

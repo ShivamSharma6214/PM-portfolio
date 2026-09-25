@@ -82,7 +82,7 @@ export const a11y = {
   skipLink: "Skip to content",
   navLandmark: "Primary navigation",
   emailLink: `Email Shivam Sharma at sharmashivam6214@gmail.com`,
-  resumeLink: "Download résumé, PDF, opens in a new tab",
+  resumeLink: "View résumé",
   projectCardLink: (project: string) => `Read the ${project} case study`,
   scrollProgress: "Page progress",
   themeGroup: "Colour theme",

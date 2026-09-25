@@ -27,6 +27,7 @@ interface ButtonProps {
   variant?: Variant;
   size?: Size;
   external?: boolean;
+  download?: boolean | string;
   className?: string;
   "aria-label"?: string;
   onClick?: () => void;
@@ -39,6 +40,7 @@ export function Button({
   variant = "primary",
   size = "md",
   external = false,
+  download,
   className = "",
   onClick,
   type = "button",
@@ -59,6 +61,7 @@ export function Button({
       <a
         href={href}
         className={classes}
+        download={download}
         {...(href.startsWith("mailto:")
           ? {}
           : { target: "_blank", rel: "noopener noreferrer" })}
@@ -70,7 +73,7 @@ export function Button({
   }
 
   return (
-    <Link href={href} className={classes} {...rest}>
+    <Link href={href} className={classes} download={download} {...rest}>
       {children}
     </Link>
   );

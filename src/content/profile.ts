@@ -9,7 +9,8 @@ export const profile = {
   locationShort: "Gurugram, India · IST",
   graduating: "Expected November 2026",
   siteUrl: "https://shivam-sharma-portfolio-theta.vercel.app",
-  resumeHref: "/Shivam_Sharma_PM_Resume_Accurate_Title.pdf",
+  resumeHref: "/resume",
+  resumeDownloadHref: "/Shivam_Sharma_PM_Resume.pdf",
   links: {
     linkedin: "https://linkedin.com/in/shivamsharma6214",
     github: "https://github.com/ShivamSharma6214",

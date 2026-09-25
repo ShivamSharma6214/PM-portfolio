@@ -37,7 +37,7 @@ export const footer = {
     { label: "How I Work", href: "/#practice" },
     { label: "Skills", href: "/#skills" },
     { label: "Background", href: "/#background" },
-    { label: "Résumé", href: profile.resumeHref, external: true },
+    { label: "Résumé", href: profile.resumeHref },
     { label: "GitHub", href: profile.links.github, external: true },
     { label: "LinkedIn", href: profile.links.linkedin, external: true },
     { label: "Email", href: `mailto:${profile.email}` },
