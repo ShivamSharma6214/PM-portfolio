@@ -65,6 +65,7 @@ export function Hero() {
                 <Button
                   href={profile.resumeHref}
                   variant="secondary"
+                  external
                   aria-label={a11y.resumeLink}
                 >
                   {buttons.heroSecondary}

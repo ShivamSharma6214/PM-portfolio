@@ -143,6 +143,7 @@ export function SiteHeader({ variant = "home" }: { variant?: "home" | "sub" }) {
               href={profile.resumeHref}
               variant="secondary"
               size="sm"
+              external
               aria-label={a11y.resumeLink}
             >
               {buttons.heroSecondary}
@@ -216,6 +217,7 @@ export function SiteHeader({ variant = "home" }: { variant?: "home" | "sub" }) {
                     href={profile.resumeHref}
                     variant="secondary"
                     size="sm"
+                    external
                     aria-label={a11y.resumeLink}
                   >
                     {buttons.heroSecondary}
